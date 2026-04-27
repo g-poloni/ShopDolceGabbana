@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    tools:showIn="navigation_view">
+
+    <group android:checkableBehavior="single">
+        <item
+            android:id="@+id/nav_prime"
+            android:icon="@drawable/iccart"
+            android:title="Dolce e Gabbana" />
+
+        <item
+            android:id="@+id/nav_fashion"
+            android:icon="@drawable/icfashion"
+            android:title="Outlet" />
+
+        <item
+            android:id="@+id/nav_eletronics"
+            android:icon="@drawable/icchildren"
+            android:title="Children" />
+
+        <item
+            android:id="@+id/nav_Food"
+            android:icon="@drawable/icsummer"
+            android:title="Summer Fashion" />
+
+        <item
+            android:id="@+id/nav_Beauty"
+            android:icon="@drawable/icjewelry"
+            android:title="Jewelry and Watches" />
+    </group>
+</menu>
